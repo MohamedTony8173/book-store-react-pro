@@ -1,0 +1,165 @@
+/* ==========================================================================
+   Desktop / Base Styles (Your Original Styles with minor responsive fixes)
+   ========================================================================== */
+.contact-page {
+    width: 90%;
+    min-height: 100vh;
+    /* Changed from height to min-height to accommodate stacked content on mobile */
+    margin: 0 auto;
+}
+
+.contact-wrapper {
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-bottom: 1px solid var(--gray-color);
+    padding: 1rem;
+    margin-top: 2rem;
+    background: var(--white-color);
+    border-radius: 4px;
+    box-shadow: 2px 2px 4px #ebebeb;
+}
+
+.contact-item {
+    width: 30%;
+    margin: 0 5px;
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+    flex-direction: column;
+    justify-content: center;
+    color: var(--gray-color);
+}
+
+.contact-item-icon {
+    font-size: 1.5rem;
+}
+
+.contact-item-text {
+    color: var(--primary-color);
+    text-align: center;
+    /* Added to keep text centered when wrapping */
+}
+
+/* Form Styles */
+.form-container- {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.right-contact {
+    flex: 5;
+    align-self: flex-start;
+    background: var(--white-color);
+    padding: 1.5rem;
+    border-radius: 4px;
+    box-shadow: 2px 2px 4px #ebebeb;
+}
+
+.right-contact img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.contact-form {
+    flex: 7;
+    width: 100%;
+    background: var(--white-color);
+    padding: 1rem;
+    border-radius: 4px;
+    box-shadow: 2px 2px 4px #ebebeb;
+    margin-bottom: 1.5rem;
+
+}
+
+.contact-form-title {
+    font-size: 2rem;
+    text-transform: capitalize;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--gray-color);
+    width: max-content;
+}
+
+.form-b {
+    margin: 0 0 1.5rem 0;
+    width: 100%;
+}
+
+
+.form-b label {
+    text-transform: capitalize;
+    margin-bottom: .3rem;
+    color: var(--gray-color);
+    display: block;
+}
+
+.form-b input,
+textarea {
+    width: 100%;
+    padding: .5rem 1rem;
+    outline: none;
+    border: 1px solid #cecece;
+    font-size: 1rem;
+    border-radius: 4px;
+}
+
+.btn-contact {
+    padding: .5rem 1rem;
+    text-transform: capitalize;
+    background: var(--orange-color);
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+}
+
+.btn-contact:hover {
+    opacity: .9;
+}
+
+/* ==========================================================================
+   Media Query for Tablets & Mobile (Max-width: 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .contact-page {
+        width: 95%;
+        /* More edge space on mobile */
+    }
+
+    /* Stack the contact info items vertically instead of horizontally */
+    .contact-wrapper {
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 1.5rem 1rem;
+    }
+
+    .contact-item {
+        width: 100%;
+        /* Take full width when stacked */
+        margin: 0;
+    }
+
+    /* Stack the image and the form vertically */
+    .form-container- {
+        flex-direction: column-reverse;
+        /* Puts the form on top, image on the bottom */
+        gap: 1.5rem;
+    }
+
+    .right-contact,
+    .contact-form {
+        flex: none;
+        /* Reset the flex growth ratios */
+        width: 100%;
+        /* Force elements to take full width */
+    }
+
+    /* Scale down the title slightly for smaller screens */
+    .contact-form-title {
+        font-size: 1.6rem;
+    }
+}

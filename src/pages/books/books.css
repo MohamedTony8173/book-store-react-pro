@@ -1,0 +1,281 @@
+.book {
+    padding: 30px;
+}
+
+.book-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    width: 90%;
+    margin: 0 auto;
+
+}
+
+.book-image {
+    width: 30%;
+    /* height: 100%; */
+    object-fit: cover;
+    padding: 10px;
+    box-shadow: 0 0 3px #f3f3f327;
+    border-radius: 4px;
+    background: var(--white-color);
+}
+
+
+.book-content-info {
+    width: 60%;
+}
+
+.book-title {
+    text-transform: capitalize;
+    font-size: 1.8rem;
+    color: var(--primary-color);
+}
+
+.book-author {
+    color: var(--gray-color);
+    text-transform: capitalize;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.author-wrap {
+    margin: .3rem 0 1rem 0;
+}
+
+.author {
+    color: var(--light-blue-color);
+}
+
+.book-add-to-cart {
+    display: flex;
+    align-items: center;
+    margin: .7rem 0;
+    gap: 8px;
+}
+
+.num-input {
+    padding: .5rem 1rem;
+    border: 1px solid #ececec;
+    width: 80px;
+    display: block;
+    font-size: 1rem;
+}
+
+.add-to-cart {
+    padding: .5rem 1rem;
+    border: none;
+    background: var(--golden-color);
+    border-radius: 4px;
+    text-transform: capitalize;
+    cursor: pointer;
+
+}
+
+.add-to-cart:hover {
+    opacity: .9;
+}
+
+.book-description {
+    width: 100%;
+    line-height: 1.6;
+    color: var(--black-color);
+    max-width: 800px;
+
+
+}
+
+
+.book-icons {
+    width: 90%;
+    line-height: 1.6;
+    color: var(--black-color);
+    margin-top: 1rem;
+
+}
+
+.book-icon {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--primary-color);
+}
+
+.desc-book-head {
+    display: block;
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+.wrap-desc {
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 1rem;
+}
+
+.book-price {
+    margin-top: .7rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.price {
+    display: inline-block;
+    color: var(--green-color);
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* =========================
+   Tablet (992px and below)
+========================= */
+@media (max-width: 992px) {
+    .book-content {
+        width: 95%;
+        gap: 2rem;
+    }
+
+    .book-image {
+        width: 40%;
+    }
+
+    .book-content-info {
+        width: 60%;
+    }
+
+    .book-description,
+    .book-icons {
+        width: 90%;
+    }
+
+    .book-title {
+        font-size: 1.6rem;
+    }
+
+    .book-price {
+
+        justify-content: center;
+    }
+
+}
+
+/* =========================
+   Mobile (768px and below)
+========================= */
+@media (max-width: 768px) {
+    .book {
+        padding: 20px 15px;
+    }
+
+    .book-content {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        text-align: center;
+    }
+
+    .book-image {
+        width: 70%;
+        max-width: 320px;
+    }
+
+    .book-content-info {
+        width: 100%;
+    }
+
+    .author-wrap {
+        margin-bottom: 1rem;
+    }
+
+    .book-add-to-cart {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .book-description,
+    .book-icons {
+        width: 100%;
+    }
+
+    .book-icon {
+
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
+
+    .book-title {
+        font-size: 1.5rem;
+    }
+
+    .book-author {
+        font-size: 1.1rem;
+    }
+
+    .book-description {
+        margin-left: 0;
+    }
+
+    .book-price {
+
+        justify-content: center;
+    }
+}
+
+/* =========================
+   Small Mobile (480px and below)
+========================= */
+@media (max-width: 480px) {
+    .book {
+        padding: 15px 10px;
+    }
+
+    .book-image {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .book-title {
+        font-size: 1.3rem;
+    }
+
+    .book-author {
+        font-size: 1rem;
+    }
+
+    .book-add-to-cart {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .num-input,
+    .add-to-cart {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .add-to-cart {
+        padding: 0.75rem 1rem;
+    }
+
+    .book-description {
+        font-size: 0.95rem;
+        margin-left: 0;
+    }
+
+    .book-icons {
+        font-size: 0.95rem;
+
+    }
+
+    .book-icon {
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
+    .book-price {
+
+        justify-content: center;
+    }
+}

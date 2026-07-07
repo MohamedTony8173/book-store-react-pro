@@ -1,0 +1,168 @@
+.authors {
+    padding: 2rem;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.author-search-wrapper {
+    margin: .5rem 0;
+    width: 100%;
+}
+
+.input-search {
+    padding: .5rem 1rem;
+    border: 1px solid #cecece;
+    font-size: 1rem;
+    border-radius: 4px;
+}
+
+
+.author-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 100%;
+    gap: .7rem;
+    background: var(--white-color);
+    border-radius: 4px;
+    box-shadow: 0 2px 5px var(--white-color);
+    padding: 0 0 2rem 0;
+
+}
+
+.author {
+    width: 200px;
+    height: 200px;
+    margin: 1.5rem 0;
+
+
+}
+
+
+.author-img {
+    width: 100%;
+    height: 100%;
+    max-width: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px #cececeb7;
+}
+
+.author-name {
+    font-size: 1.1rem;
+}
+
+
+/* ==========================
+   Tablet (992px)
+========================== */
+@media (max-width: 992px) {
+    .authors {
+        width: 95%;
+        padding: 1.5rem;
+    }
+
+    .author-wrapper {
+        gap: 1rem;
+    }
+
+    .author {
+        width: 180px;
+        height: 180px;
+    }
+
+    .author-img {
+        max-width: 180px;
+    }
+}
+
+/* ==========================
+   Mobile (768px)
+========================== */
+@media (max-width: 768px) {
+    .authors {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .author-search-wrapper {
+        margin-bottom: 1rem;
+    }
+
+    .input-search {
+        width: 100%;
+        font-size: 1rem;
+    }
+
+    .author-wrapper {
+        gap: 1rem;
+        padding-bottom: 1.5rem;
+    }
+
+    .author {
+        width: 160px;
+        height: 160px;
+        margin: 1rem 0;
+    }
+
+    .author-img {
+        max-width: 160px;
+    }
+
+    .author-name {
+        font-size: 1rem;
+        text-align: center;
+    }
+}
+
+/* ==========================
+   Small Mobile (576px)
+========================== */
+@media (max-width: 576px) {
+    .authors {
+        padding: 0.75rem;
+    }
+
+    .author-wrapper {
+        justify-content: center;
+        gap: 0.75rem;
+    }
+
+    .author {
+        width: 140px;
+        height: 140px;
+    }
+
+    .author-img {
+        max-width: 140px;
+    }
+
+    .author-name {
+        font-size: 0.95rem;
+    }
+}
+
+/* ==========================
+   Extra Small (400px)
+========================== */
+@media (max-width: 400px) {
+    .author {
+        width: 120px;
+        height: 120px;
+    }
+
+    .author-img {
+        max-width: 120px;
+    }
+
+    .author-name {
+        font-size: 0.9rem;
+    }
+
+    .input-search {
+        font-size: 0.95rem;
+        padding: 0.6rem 0.8rem;
+    }
+}

@@ -1,0 +1,203 @@
+.footer {
+    width: 100%;
+    padding: .5rem 1rem;
+    background: var(--primary-color);
+}
+
+.footer-wrap {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.footer-social-media {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: .7rem;
+    border-bottom: 1px solid #afafaf9f;
+}
+
+.footer-social-media-text {
+    color: var(--body-color);
+    text-transform: capitalize;
+    font-size: 1.2rem;
+}
+
+.footer-social-media-icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+}
+
+.footer-social-media-icon {
+    background: var(--body-color);
+    color: var(--primary-color);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+
+.footer-links-wrapper {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 1rem;
+}
+
+.footer-links-items {
+    width: 30%;
+}
+
+.footer-links-items-title {
+    color: var(--body-color);
+    text-transform: capitalize;
+    font-size: 1.2rem;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #afafaf9f;
+    width: max-content;
+}
+
+
+
+.footer-links {
+    padding: 5px;
+}
+
+.footer-link a {
+    font-size: 1.2rem;
+    color: var(--footer-color);
+    margin-bottom: 10px;
+    cursor: pointer;
+    display: block;
+
+}
+
+
+
+.footer-address-item,
+.footer-desc {
+    margin-bottom: 10px;
+    color: var(--footer-color);
+}
+
+/* ===========================
+   Tablets
+=========================== */
+@media (max-width: 992px) {
+    .footer-wrap {
+        width: 95%;
+    }
+
+    .footer-links-wrapper {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .footer-links-items {
+        width: 45%;
+    }
+
+    .footer-links-items:last-of-type {
+        width: 90%;
+    }
+}
+
+/* ===========================
+   Mobile
+=========================== */
+@media (max-width: 768px) {
+    .footer-social-media {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .footer-social-media-text {
+        font-size: 1rem;
+    }
+
+    .footer-social-media-icon {
+        width: 35px;
+        height: 35px;
+    }
+
+    .footer-links-wrapper {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .footer-links-items {
+        width: 100%;
+    }
+
+    .footer-links-items-title {
+        font-size: 1.1rem;
+    }
+
+    .footer-link,
+    .footer-desc,
+    .footer-address-item {
+        font-size: 1rem;
+    }
+
+    .footer-links-items:last-of-type {
+        width: 90%;
+    }
+}
+
+/* ===========================
+   Small Phones
+=========================== */
+@media (max-width: 480px) {
+    .footer {
+        padding: 1rem 0.5rem;
+    }
+
+    .footer-wrap {
+        width: 100%;
+    }
+
+    .footer-social-media {
+        padding: 0.5rem;
+    }
+
+    .footer-social-media-text {
+        font-size: 0.9rem;
+    }
+
+    .footer-social-media-icons {
+        gap: 8px;
+    }
+
+    .footer-social-media-icon {
+        width: 30px;
+        height: 30px;
+        font-size: 0.9rem;
+    }
+
+    .footer-links-wrapper {
+        padding: 0.5rem;
+    }
+
+    .footer-links-items-title {
+        font-size: 1rem;
+    }
+
+    .footer-link,
+    .footer-desc,
+    .footer-address-item {
+        font-size: 0.9rem;
+    }
+
+    .footer-links-items:last-of-type {
+        width: 90%;
+    }
+}
